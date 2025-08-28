@@ -1,0 +1,2 @@
+openai-agents-sdk
+python-dotenv
